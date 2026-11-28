@@ -1,0 +1,61 @@
+file,field,definition,missing_values
+S6_GSVA_stage_trends.csv,pathway,Original pathway / gene-set label; preserve exact spelling.,Preserved exactly; empty/NA/NaN are not recoded
+S6_GSVA_stage_trends.csv,spearman_rho,Spearman rank correlation coefficient.,Preserved exactly; empty/NA/NaN are not recoded
+S6_GSVA_stage_trends.csv,p_value,Unadjusted P value from the source analysis; see script for test and testing family.,Preserved exactly; empty/NA/NaN are not recoded
+S6_GSVA_stage_trends.csv,n,Number of observations reported for this row; unit follows the original analysis.,Preserved exactly; empty/NA/NaN are not recoded
+S6_GSVA_stage_trends.csv,FDR,Original false-discovery-rate adjusted P value; adjustment family is defined in the source script.,Preserved exactly; empty/NA/NaN are not recoded
+S6_Hallmark_GSEA_full.csv,pathway,Original pathway / gene-set label; preserve exact spelling.,Preserved exactly; empty/NA/NaN are not recoded
+S6_Hallmark_GSEA_full.csv,NES,Normalized enrichment score from fgsea.,Preserved exactly; empty/NA/NaN are not recoded
+S6_Hallmark_GSEA_full.csv,ES,Enrichment score from fgsea.,Preserved exactly; empty/NA/NaN are not recoded
+S6_Hallmark_GSEA_full.csv,pval,fgsea unadjusted P value.,Preserved exactly; empty/NA/NaN are not recoded
+S6_Hallmark_GSEA_full.csv,padj,fgsea adjusted P value.,Preserved exactly; empty/NA/NaN are not recoded
+S6_Hallmark_GSEA_full.csv,size,Gene-set size used by the source fgsea result.,Preserved exactly; empty/NA/NaN are not recoded
+S6_Hallmark_GSEA_full.csv,leadingEdge,Semicolon-separated leading-edge gene labels from the original result.,Preserved exactly; empty/NA/NaN are not recoded
+S6_KEGG_GSEA_full.csv,pathway,Original pathway / gene-set label; preserve exact spelling.,Preserved exactly; empty/NA/NaN are not recoded
+S6_KEGG_GSEA_full.csv,NES,Normalized enrichment score from fgsea.,Preserved exactly; empty/NA/NaN are not recoded
+S6_KEGG_GSEA_full.csv,ES,Enrichment score from fgsea.,Preserved exactly; empty/NA/NaN are not recoded
+S6_KEGG_GSEA_full.csv,pval,fgsea unadjusted P value.,Preserved exactly; empty/NA/NaN are not recoded
+S6_KEGG_GSEA_full.csv,padj,fgsea adjusted P value.,Preserved exactly; empty/NA/NaN are not recoded
+S6_KEGG_GSEA_full.csv,size,Gene-set size used by the source fgsea result.,Preserved exactly; empty/NA/NaN are not recoded
+S6_KEGG_GSEA_full.csv,leadingEdge,Semicolon-separated leading-edge gene labels from the original result.,Preserved exactly; empty/NA/NaN are not recoded
+S6_Reactome_GSEA_full.csv,pathway,Original pathway / gene-set label; preserve exact spelling.,Preserved exactly; empty/NA/NaN are not recoded
+S6_Reactome_GSEA_full.csv,NES,Normalized enrichment score from fgsea.,Preserved exactly; empty/NA/NaN are not recoded
+S6_Reactome_GSEA_full.csv,ES,Enrichment score from fgsea.,Preserved exactly; empty/NA/NaN are not recoded
+S6_Reactome_GSEA_full.csv,pval,fgsea unadjusted P value.,Preserved exactly; empty/NA/NaN are not recoded
+S6_Reactome_GSEA_full.csv,padj,fgsea adjusted P value.,Preserved exactly; empty/NA/NaN are not recoded
+S6_Reactome_GSEA_full.csv,size,Gene-set size used by the source fgsea result.,Preserved exactly; empty/NA/NaN are not recoded
+S6_Reactome_GSEA_full.csv,leadingEdge,Semicolon-separated leading-edge gene labels from the original result.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_gene_module_assignment.csv,Ensembl,Ensembl gene identifier retained by the original pipeline.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_gene_module_assignment.csv,module_label,Numeric WGCNA module label.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_gene_module_assignment.csv,module_color,WGCNA module color label; not a cell type.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_module_enrichment_full.csv,module_color,WGCNA module color label; not a cell type.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_module_enrichment_full.csv,collection,Gene-set collection label used by the original enrichment analysis.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_module_enrichment_full.csv,pathway,Original pathway / gene-set label; preserve exact spelling.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_module_enrichment_full.csv,overlap,Number of overlapping genes reported in the original enrichment test.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_module_enrichment_full.csv,module_size,Number of genes in the source module / tested universe definition.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_module_enrichment_full.csv,gene_set_size,Gene-set size in the original enrichment universe.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_module_enrichment_full.csv,p_value,Unadjusted P value from the source analysis; see script for test and testing family.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_module_enrichment_full.csv,overlap_genes,Original overlap gene labels; retain original delimiter.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_module_enrichment_full.csv,FDR,Original false-discovery-rate adjusted P value; adjustment family is defined in the source script.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_module_trait.csv,eigengene,Module eigengene identifier.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_module_trait.csv,module_color,WGCNA module color label; not a cell type.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_module_trait.csv,trait,Original phenotype or signature trait label.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_module_trait.csv,n,Number of observations reported for this row; unit follows the original analysis.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_module_trait.csv,pearson_r,Pearson correlation coefficient.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_module_trait.csv,pearson_p,Original Pearson correlation P value.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_module_trait.csv,spearman_rho,Spearman rank correlation coefficient.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_module_trait.csv,spearman_p,Original Spearman correlation P value.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_module_trait.csv,pearson_FDR,Original adjusted Pearson P value.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_module_trait.csv,spearman_FDR,Original adjusted Spearman P value.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_parameters.csv,parameter,Original WGCNA parameter name.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_parameters.csv,value,Original parameter value; mixed numeric/text column.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_yellow_hub_gene_statistics.csv,module_color,WGCNA module color label; not a cell type.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_yellow_hub_gene_statistics.csv,Ensembl,Ensembl gene identifier retained by the original pipeline.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_yellow_hub_gene_statistics.csv,Gene,Original gene symbol / label.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_yellow_hub_gene_statistics.csv,MM,Module membership correlation from the original WGCNA script.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_yellow_hub_gene_statistics.csv,MM_p,Original module-membership P value.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_yellow_hub_gene_statistics.csv,GS_fibrosis_rho,Spearman gene-significance correlation with fibrosis.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_yellow_hub_gene_statistics.csv,GS_p,Original gene-significance P value.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_yellow_hub_gene_statistics.csv,GS_FDR,Original adjusted gene-significance P value.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_yellow_hub_gene_statistics.csv,predefined_hub,Original Boolean hub rule result; not experimental validation.,Preserved exactly; empty/NA/NaN are not recoded
+S7_WGCNA_yellow_hub_gene_statistics.csv,module_status,Original key/non-key module context label.,Preserved exactly; empty/NA/NaN are not recoded

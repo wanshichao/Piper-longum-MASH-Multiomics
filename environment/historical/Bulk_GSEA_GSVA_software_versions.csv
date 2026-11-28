@@ -1,0 +1,8 @@
+"package","version"
+"R","R version 4.4.1 (2024-06-14 ucrt)"
+"edgeR","4.4.2"
+"limma","3.62.2"
+"fgsea","1.32.4"
+"GSVA","2.0.7"
+"msigdbr","7.5.1"
+"BiocParallel","1.40.0"

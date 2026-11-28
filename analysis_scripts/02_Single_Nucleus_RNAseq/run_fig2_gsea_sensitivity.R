@@ -1,0 +1,10 @@
+options(stringsAsFactors=FALSE)
+root<-Sys.getenv("BIBA_PROJECT_ROOT", unset=".");out<-Sys.getenv('SENS_OUT');.libPaths(c(file.path(root,'R_library_4.4'),Sys.getenv("BIBA_R_LIBRARY", unset=.Library),.libPaths()))
+suppressPackageStartupMessages({library(fgsea);library(msigdbr);library(BiocParallel)})
+rd<-function(p)read.csv(file.path(root,p),check.names=FALSE,fileEncoding='UTF-8-BOM')
+sets<-split(msigdbr(db_species='HS',species='human',collection='H')$gene_symbol,msigdbr(db_species='HS',species='human',collection='H')$gs_name)
+run<-function(p,de){d<-rd(p);rk<-sign(d$logFC)*sqrt(pmax(d$F,0));names(rk)<-d$gene;rk<-sort(rk[is.finite(rk)],decreasing=TRUE);set.seed(20260618);x<-fgseaMultilevel(pathways=sets,stats=rk,minSize=10,maxSize=500,eps=0,BPPARAM=SerialParam());x<-as.data.frame(x);x$leadingEdge<-vapply(x$leadingEdge,paste,character(1),collapse=';');x$design<-de;x}
+a<-run('results/_Figure2_core_hepatocyte_formal_v3/04_edgeR/core_fibrosis_ordinal_edgeR.csv','original_numeric')
+b<-run('results/_FINAL_CONTROL_EXCLUSION_SENSITIVITY_V1/10_FIGURE2_ordinal_TRUE_edgeR.csv','case_only')
+z<-rbind(a,b);write.csv(z,file.path(out,'16_FIGURE2_HALLMARK_GSEA_SENSITIVITY.csv'),row.names=FALSE)
+cat('Hallmark tested:',nrow(a),nrow(b),' significant original/case:',sum(a$padj<.05),sum(b$padj<.05),'\n')

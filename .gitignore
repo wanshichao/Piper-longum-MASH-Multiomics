@@ -1,0 +1,38 @@
+# Local analysis workspaces and human study inputs
+/raw_data/
+/input_data/
+/results/
+/work/
+/bulkGEO*/
+/data/spatial_GSE*/
+*.rds
+*.RData
+*.rda
+*.h5
+*.h5ad
+*.h5seurat
+*.mtx
+*.mtx.gz
+*.fastq*
+*.bam
+*.cram
+# Local environments and caches
+.Rhistory
+.Rproj.user/
+__pycache__/
+*.py[cod]
+.venv/
+R_libs/
+R_library*/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+# Private review records and packaging outputs
+/audit/
+/internal/
+*_Local_Audit/
+PUBLIC_GITHUB_RELEASE_CHECK.md
+PUBLIC_FILE_MANIFEST.csv
+*.zip

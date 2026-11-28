@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: 'Please cite this code release and the associated manuscript. Code author and copyright holder:
+  Shichao Wan. MIT applies only to the 24 files listed in docs/MIT_LICENSED_FILES.csv. P02 is excluded;
+  see P02_LICENSE_NOTICE.md. Third-party software and data retain their own terms.'
+type: software
+title: 'Analysis code for: Integrating Serum Pharmacochemistry and Human Liver Multi-Omics to Investigate
+  the Potential Hepatoprotective Activity of Piper longum, a Food–Medicine Dual-Use Plant, in Metabolic
+  Dysfunction-Associated Steatohepatitis'
+version: 1.1.0
+date-released: '2026-11-29'
+authors:
+- family-names: Wan
+  given-names: Shichao
+abstract: Research code for human liver single-nucleus, spatial and bulk transcriptomic analyses of Piper
+  longum-associated candidate mechanisms in MASH, including Monocle3 trajectory, TF activity, matched
+  backgrounds, a curated mechanism axis, WGCNA, candidate-target prioritization and figure composition.
+keywords:
+- MASH
+- Piper longum
+- single-nucleus RNA-seq
+- spatial transcriptomics
+- WGCNA
+- fibrosis
+- hepatocellular lipid accumulation
+- serum pharmacochemistry
+- steatohepatitis
+preferred-citation:
+  type: unpublished
+  title: Integrating Serum Pharmacochemistry and Human Liver Multi-Omics to Investigate the Potential
+    Hepatoprotective Activity of Piper longum, a Food–Medicine Dual-Use Plant, in Metabolic Dysfunction-Associated
+    Steatohepatitis
+  authors:
+  - family-names: Huang
+    given-names: Wei
+  - family-names: Wan
+    given-names: Shichao
+  - family-names: Li
+    given-names: Ning
+  - family-names: Deng
+    given-names: Yuanyuan
+  - family-names: Yu
+    given-names: He
+  - family-names: Hu
+    given-names: Congxue
+  - family-names: Bao
+    given-names: Lidao
+  - family-names: Xu
+    given-names: Yingqi

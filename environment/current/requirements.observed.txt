@@ -1,0 +1,10 @@
+# Observed preparation environment on 2026-11-29; not a tested historical lockfile.
+# PyMuPDF is used by P02, which has a separate license notice.
+numpy==1.26.4
+pandas==2.1.4
+scipy==1.11.4
+matplotlib==3.8.0
+networkx==3.1
+requests==2.31.0
+scikit-learn==1.2.2
+PyMuPDF==1.27.2.3

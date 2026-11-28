@@ -1,0 +1,10 @@
+file,description,rows,columns,analytical_entry
+S6_GSVA_stage_trends.csv,GSVA pathway-stage trends,117,5,A04
+S6_Hallmark_GSEA_full.csv,Hallmark GSEA results,50,7,A04
+S6_KEGG_GSEA_full.csv,KEGG GSEA results,170,7,A04
+S6_Reactome_GSEA_full.csv,Reactome GSEA results,931,7,A04
+S7_WGCNA_gene_module_assignment.csv,Gene-to-module assignments,8000,3,A05
+S7_WGCNA_module_enrichment_full.csv,Module enrichment results,6660,9,A05
+S7_WGCNA_module_trait.csv,Module-trait associations,132,10,A05
+S7_WGCNA_parameters.csv,Recorded WGCNA parameters,9,2,A05
+S7_WGCNA_yellow_hub_gene_statistics.csv,Yellow-module gene statistics,522,10,A05

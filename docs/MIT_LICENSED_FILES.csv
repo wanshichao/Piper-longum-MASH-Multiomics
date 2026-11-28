@@ -1,0 +1,25 @@
+script_id,file,license,copyright
+A01,analysis_scripts/02_Single_Nucleus_RNAseq/run_fig2_case_sensitivity.R,MIT,Copyright (c) 2026 Shichao Wan
+A02,analysis_scripts/02_Single_Nucleus_RNAseq/run_fig2_gsea_sensitivity.R,MIT,Copyright (c) 2026 Shichao Wan
+A03,analysis_scripts/06_Bulk_WGCNA/run_bulk_round2_locked_mechanism_axis.py,MIT,Copyright (c) 2026 Shichao Wan
+A04,analysis_scripts/06_Bulk_WGCNA/run_formal_gsea_gsva_v2.R,MIT,Copyright (c) 2026 Shichao Wan
+A05,analysis_scripts/06_Bulk_WGCNA/run_formal_fulltranscriptome_wgcna_v2.R,MIT,Copyright (c) 2026 Shichao Wan
+P01,analysis_scripts/10_Figure_Generation/Figure3_FINAL_REVISED_v13_FOOD_FUNCTION_SIZE_FOR_WINDOWS.R,MIT,Copyright (c) 2026 Shichao Wan
+C035,analysis_scripts/Figure3_Trajectory_TF/C035/18D_formal_Monocle3_hepatocyte_pseudotime.R,MIT,Copyright (c) 2026 Shichao Wan
+C069,analysis_scripts/Figure3_Trajectory_TF/C069/run_Monocle3_dynamic_modules_publication_v1.R,MIT,Copyright (c) 2026 Shichao Wan
+C072,analysis_scripts/Figure3_Trajectory_TF/C072/18I_TF_regulon_activity_along_Monocle3_pseudotime.R,MIT,Copyright (c) 2026 Shichao Wan
+C090,analysis_scripts/Figure5_Spatial/C090/12B_spatial_Biba_score_mapping.R,MIT,Copyright (c) 2026 Shichao Wan
+C091,analysis_scripts/Figure5_Spatial/C091/12C_spatial_Biba_hotspot_colocalization.R,MIT,Copyright (c) 2026 Shichao Wan
+C092,analysis_scripts/Figure5_Spatial/C092/12G_spatial_cell_type_domain_annotation.R,MIT,Copyright (c) 2026 Shichao Wan
+C106,analysis_scripts/Figure6_Mechanism_Axis/C106/03b_refine_scRNA_matched_sets.R,MIT,Copyright (c) 2026 Shichao Wan
+C107,analysis_scripts/Figure6_Mechanism_Axis/C107/04_scRNA_matched_null_endpoints.R,MIT,Copyright (c) 2026 Shichao Wan
+C109,analysis_scripts/Figure6_Mechanism_Axis/C109/05b_refine_spatial_matched_sets.R,MIT,Copyright (c) 2026 Shichao Wan
+C110,analysis_scripts/Figure6_Mechanism_Axis/C110/06_spatial_matched_null_endpoints.R,MIT,Copyright (c) 2026 Shichao Wan
+C116,analysis_scripts/Figure6_Mechanism_Axis/C116/build_mechanism_axis_lock.py,MIT,Copyright (c) 2026 Shichao Wan
+C118,analysis_scripts/Figure6_Mechanism_Axis/C118/run_external_bulk_validation_v3.R,MIT,Copyright (c) 2026 Shichao Wan
+C140,analysis_scripts/Figure7_Target_Prioritization/C140/run_ml_locked_axis_target_selection.py,MIT,Copyright (c) 2026 Shichao Wan
+C142,analysis_scripts/Figure7_Target_Prioritization/C142/run_final_string_ppi_target_lock.py,MIT,Copyright (c) 2026 Shichao Wan
+C153,analysis_scripts/TableS9_Virtual_Perturbation/C153/RUN_ALDH1A1_FORMAL_CHILD.R,MIT,Copyright (c) 2026 Shichao Wan
+C154,analysis_scripts/TableS9_Virtual_Perturbation/C154/RUN_MAPK14_FORMAL_CHILD.R,MIT,Copyright (c) 2026 Shichao Wan
+C155,analysis_scripts/TableS9_Virtual_Perturbation/C155/RUN_NR3C1_FORMAL_CHILD.R,MIT,Copyright (c) 2026 Shichao Wan
+C156,analysis_scripts/TableS9_Virtual_Perturbation/C156/RUN_ROCK2_FORMAL_CHILD.R,MIT,Copyright (c) 2026 Shichao Wan

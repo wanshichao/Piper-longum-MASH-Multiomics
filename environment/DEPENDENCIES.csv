@@ -1,0 +1,133 @@
+script_id,dependency,component,observed_versions,license_metadata,observation,distribution
+A01,edgeR,External software dependency,4.4.2,GPL (>=2),Release-preparation installed metadata; historical records separate,External installation; not included
+A02,BiocParallel,External software dependency,1.40.0; 1.40.2,GPL-2 | GPL-3,Release-preparation installed metadata; historical records separate,External installation; not included
+A02,fgsea,External software dependency,1.32.4,MIT + file LICENCE,Release-preparation installed metadata; historical records separate,External installation; not included
+A02,msigdbr,External software dependency,26.1.0; 7.5.1,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+A03,matplotlib,External software dependency,3.8.0,PSF,Release-preparation installed metadata; historical records separate,External installation; not included
+A03,numpy,External software dependency,1.26.4,BSD-style metadata; installed distribution components retain their own notices,Release-preparation installed metadata; historical records separate,External installation; not included
+A03,pandas,External software dependency,2.1.4,BSD-style metadata; installed distribution components retain their own notices,Release-preparation installed metadata; historical records separate,External installation; not included
+A03,scipy,External software dependency,1.11.4,BSD,Release-preparation installed metadata; historical records separate,External installation; not included
+A04,BiocParallel,External software dependency,1.40.0; 1.40.2,GPL-2 | GPL-3,Release-preparation installed metadata; historical records separate,External installation; not included
+A04,GSVA,External software dependency,2.0.7,GPL (>= 2),Release-preparation installed metadata; historical records separate,External installation; not included
+A04,cowplot,External software dependency,1.2.0,GPL-2,Release-preparation installed metadata; historical records separate,External installation; not included
+A04,data.table,External software dependency,1.18.2.1; 1.18.4,MPL-2.0 | file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+A04,edgeR,External software dependency,4.4.2,GPL (>=2),Release-preparation installed metadata; historical records separate,External installation; not included
+A04,fgsea,External software dependency,1.32.4,MIT + file LICENCE,Release-preparation installed metadata; historical records separate,External installation; not included
+A04,ggplot2,External software dependency,3.5.2; 4.0.3,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+A04,grid,External software dependency,,No installed license metadata recorded; consult upstream terms,Release-preparation installed metadata; historical records separate,External installation; not included
+A04,limma,External software dependency,3.62.2,GPL (>=2),Release-preparation installed metadata; historical records separate,External installation; not included
+A04,msigdbr,External software dependency,26.1.0; 7.5.1,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+A04,pheatmap,External software dependency,1.0.13,GPL-2,Release-preparation installed metadata; historical records separate,External installation; not included
+A05,AnnotationDbi,External software dependency,1.68.0,Artistic-2.0,Release-preparation installed metadata; historical records separate,External installation; not included
+A05,WGCNA,External software dependency,1.74,GPL (>= 2),Release-preparation installed metadata; historical records separate,External installation; not included
+A05,data.table,External software dependency,1.18.2.1; 1.18.4,MPL-2.0 | file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+A05,ggplot2,External software dependency,3.5.2; 4.0.3,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+A05,igraph,External software dependency,2.3.0; 2.3.2,GPL (>= 2),Release-preparation installed metadata; historical records separate,External installation; not included
+A05,msigdbr,External software dependency,26.1.0; 7.5.1,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+A05,org.Hs.eg.db,External software dependency,3.20.0,Artistic-2.0,Release-preparation installed metadata; historical records separate,External installation; not included
+P01,data.table,External software dependency,1.18.2.1; 1.18.4,MPL-2.0 | file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+P01,ggplot2,External software dependency,3.5.2; 4.0.3,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+P01,grid,External software dependency,,No installed license metadata recorded; consult upstream terms,Release-preparation installed metadata; historical records separate,External installation; not included
+P01,magick,External software dependency,2.9.1,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+P01,patchwork,External software dependency,1.3.2,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+P01,pdftools,External software dependency,,No installed license metadata recorded; consult upstream terms,Release-preparation installed metadata; historical records separate,External installation; not included
+P01,scales,External software dependency,,No installed license metadata recorded; consult upstream terms,Release-preparation installed metadata; historical records separate,External installation; not included
+P01,tools,External software dependency,,No installed license metadata recorded; consult upstream terms,Release-preparation installed metadata; historical records separate,External installation; not included
+P02,pdftools,External software dependency,,No installed license metadata recorded; consult upstream terms,Release-preparation installed metadata; historical records separate,External installation; not included
+P02,PyMuPDF,External software dependency,1.27.2.3,Dual Licensed - GNU AFFERO GPL 3.0 or Artifex Commercial License,Release-preparation installed metadata; historical records separate,External installation; not included
+C035,Matrix,External software dependency,1.6-5; 1.7-1; 1.7-5,GPL (>= 2) | file LICENCE,Release-preparation installed metadata; historical records separate,External installation; not included
+C035,Seurat,External software dependency,5.5.0; 5.5.1,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C035,SeuratObject,External software dependency,5.0.2; 5.4.0,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C035,dplyr,External software dependency,1.1.4; 1.2.1,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C035,ggplot2,External software dependency,3.5.2; 4.0.3,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C035,monocle3,External software dependency,,No installed license metadata recorded; consult upstream terms,Release-preparation installed metadata; historical records separate,External installation; not included
+C035,readr,External software dependency,2.2.0,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C035,scales,External software dependency,1.4.0,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C035,stringr,External software dependency,1.6.0,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C035,tibble,External software dependency,3.2.1; 3.3.1,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C035,tidyr,External software dependency,1.3.2,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C069,Matrix,External software dependency,1.6-5; 1.7-1; 1.7-5,GPL (>= 2) | file LICENCE,Release-preparation installed metadata; historical records separate,External installation; not included
+C069,Seurat,External software dependency,5.5.0; 5.5.1,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C069,clusterProfiler,External software dependency,4.14.6,Artistic-2.0,Release-preparation installed metadata; historical records separate,External installation; not included
+C069,dplyr,External software dependency,1.1.4; 1.2.1,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C069,ggplot2,External software dependency,3.5.2; 4.0.3,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C069,monocle3,External software dependency,,No installed license metadata recorded; consult upstream terms,Release-preparation installed metadata; historical records separate,External installation; not included
+C069,msigdbr,External software dependency,26.1.0; 7.5.1,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C069,org.Hs.eg.db,External software dependency,3.20.0,Artistic-2.0,Release-preparation installed metadata; historical records separate,External installation; not included
+C069,pheatmap,External software dependency,1.0.13,GPL-2,Release-preparation installed metadata; historical records separate,External installation; not included
+C072,Matrix,External software dependency,1.6-5; 1.7-1; 1.7-5,GPL (>= 2) | file LICENCE,Release-preparation installed metadata; historical records separate,External installation; not included
+C072,Seurat,External software dependency,5.5.0; 5.5.1,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C072,SeuratObject,External software dependency,5.0.2; 5.4.0,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C072,decoupleR,External software dependency,,No installed license metadata recorded; consult upstream terms,Release-preparation installed metadata; historical records separate,External installation; not included
+C072,dorothea,External software dependency,,No installed license metadata recorded; consult upstream terms,Release-preparation installed metadata; historical records separate,External installation; not included
+C072,dplyr,External software dependency,1.1.4; 1.2.1,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C072,ggplot2,External software dependency,3.5.2; 4.0.3,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C072,readr,External software dependency,2.2.0,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C072,scales,External software dependency,1.4.0,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C072,stringr,External software dependency,1.6.0,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C072,tibble,External software dependency,3.2.1; 3.3.1,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C072,tidyr,External software dependency,1.3.2,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C090,Matrix,External software dependency,1.6-5; 1.7-1; 1.7-5,GPL (>= 2) | file LICENCE,Release-preparation installed metadata; historical records separate,External installation; not included
+C090,Seurat,External software dependency,5.5.0; 5.5.1,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C090,data.table,External software dependency,1.18.2.1; 1.18.4; 1.18.6.1,MPL-2.0 | file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C090,ggplot2,External software dependency,3.5.2; 4.0.3,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C091,Matrix,External software dependency,1.6-5; 1.7-1; 1.7-5,GPL (>= 2) | file LICENCE,Release-preparation installed metadata; historical records separate,External installation; not included
+C091,Seurat,External software dependency,5.5.0; 5.5.1,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C091,data.table,External software dependency,1.18.2.1; 1.18.4; 1.18.6.1,MPL-2.0 | file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C091,dplyr,External software dependency,1.1.4; 1.2.1,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C091,ggplot2,External software dependency,3.5.2; 4.0.3,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C091,patchwork,External software dependency,1.3.2,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C091,readr,External software dependency,2.2.0,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C091,scales,External software dependency,1.4.0,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C091,stringr,External software dependency,1.6.0,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C091,tidyr,External software dependency,1.3.2,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C092,Matrix,External software dependency,1.6-5; 1.7-1; 1.7-5,GPL (>= 2) | file LICENCE,Release-preparation installed metadata; historical records separate,External installation; not included
+C092,Seurat,External software dependency,5.5.0; 5.5.1,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C092,dplyr,External software dependency,1.1.4; 1.2.1,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C092,ggplot2,External software dependency,3.5.2; 4.0.3,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C092,patchwork,External software dependency,1.3.2,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C092,readr,External software dependency,2.2.0,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C092,scales,External software dependency,1.4.0,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C092,stringr,External software dependency,1.6.0,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C092,tidyr,External software dependency,1.3.2,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C106,data.table,External software dependency,1.18.2.1; 1.18.4; 1.18.6.1,MPL-2.0 | file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C107,Matrix,External software dependency,1.6-5; 1.7-1; 1.7-5,GPL (>= 2) | file LICENCE,Release-preparation installed metadata; historical records separate,External installation; not included
+C107,Seurat,External software dependency,5.5.0; 5.5.1,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C107,SeuratObject,External software dependency,5.0.2; 5.4.0,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C107,data.table,External software dependency,1.18.2.1; 1.18.4; 1.18.6.1,MPL-2.0 | file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C107,ggplot2,External software dependency,3.5.2; 4.0.3,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C109,data.table,External software dependency,1.18.2.1; 1.18.4; 1.18.6.1,MPL-2.0 | file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C110,Matrix,External software dependency,1.6-5; 1.7-1; 1.7-5,GPL (>= 2) | file LICENCE,Release-preparation installed metadata; historical records separate,External installation; not included
+C110,Seurat,External software dependency,5.5.0; 5.5.1,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C110,data.table,External software dependency,1.18.2.1; 1.18.4; 1.18.6.1,MPL-2.0 | file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C116,matplotlib,External software dependency,3.8.0,PSF,Release-preparation installed metadata; historical records separate,External installation; not included
+C116,numpy,External software dependency,1.26.4,BSD-style metadata; installed distribution components retain their own notices,Release-preparation installed metadata; historical records separate,External installation; not included
+C116,pandas,External software dependency,2.1.4,BSD-style metadata; installed distribution components retain their own notices,Release-preparation installed metadata; historical records separate,External installation; not included
+C118,AnnotationDbi,External software dependency,1.68.0,Artistic-2.0,Release-preparation installed metadata; historical records separate,External installation; not included
+C118,WGCNA,External software dependency,1.74,GPL (>= 2),Release-preparation installed metadata; historical records separate,External installation; not included
+C118,edgeR,External software dependency,4.4.2,GPL (>=2),Release-preparation installed metadata; historical records separate,External installation; not included
+C118,fgsea,External software dependency,1.32.4,MIT + file LICENCE,Release-preparation installed metadata; historical records separate,External installation; not included
+C118,ggplot2,External software dependency,3.5.2; 4.0.3,MIT + file LICENSE,Release-preparation installed metadata; historical records separate,External installation; not included
+C118,limma,External software dependency,3.62.2,GPL (>=2),Release-preparation installed metadata; historical records separate,External installation; not included
+C118,org.Hs.eg.db,External software dependency,3.20.0,Artistic-2.0,Release-preparation installed metadata; historical records separate,External installation; not included
+C140,matplotlib,External software dependency,3.8.0,PSF,Release-preparation installed metadata; historical records separate,External installation; not included
+C140,numpy,External software dependency,1.26.4,BSD-style metadata; installed distribution components retain their own notices,Release-preparation installed metadata; historical records separate,External installation; not included
+C140,pandas,External software dependency,2.1.4,BSD-style metadata; installed distribution components retain their own notices,Release-preparation installed metadata; historical records separate,External installation; not included
+C140,scikit-learn,External software dependency,1.2.2,new BSD,Release-preparation installed metadata; historical records separate,External installation; not included
+C142,matplotlib,External software dependency,3.8.0,PSF,Release-preparation installed metadata; historical records separate,External installation; not included
+C142,networkx,External software dependency,3.1,BSD-3-Clause (installed LICENSE.txt),Release-preparation installed metadata; historical records separate,External installation; not included
+C142,numpy,External software dependency,1.26.4,BSD-style metadata; installed distribution components retain their own notices,Release-preparation installed metadata; historical records separate,External installation; not included
+C142,pandas,External software dependency,2.1.4,BSD-style metadata; installed distribution components retain their own notices,Release-preparation installed metadata; historical records separate,External installation; not included
+C142,requests,External software dependency,2.31.0,Apache 2.0,Release-preparation installed metadata; historical records separate,External installation; not included
+C153,Matrix,External software dependency,1.6-5; 1.7-1; 1.7-5,GPL (>= 2) | file LICENCE,Release-preparation installed metadata; historical records separate,External installation; not included
+C153,scTenifoldKnk,External software dependency,1.1,GPL (>= 2),Release-preparation installed metadata; historical records separate,External installation; not included
+C153,scTenifoldNet,External software dependency,1.4,GPL (>= 2),Release-preparation installed metadata; historical records separate,External installation; not included
+C154,Matrix,External software dependency,1.6-5; 1.7-1; 1.7-5,GPL (>= 2) | file LICENCE,Release-preparation installed metadata; historical records separate,External installation; not included
+C154,scTenifoldKnk,External software dependency,1.1,GPL (>= 2),Release-preparation installed metadata; historical records separate,External installation; not included
+C154,scTenifoldNet,External software dependency,1.4,GPL (>= 2),Release-preparation installed metadata; historical records separate,External installation; not included
+C155,Matrix,External software dependency,1.6-5; 1.7-1; 1.7-5,GPL (>= 2) | file LICENCE,Release-preparation installed metadata; historical records separate,External installation; not included
+C155,scTenifoldKnk,External software dependency,1.1,GPL (>= 2),Release-preparation installed metadata; historical records separate,External installation; not included
+C155,scTenifoldNet,External software dependency,1.4,GPL (>= 2),Release-preparation installed metadata; historical records separate,External installation; not included
+C156,Matrix,External software dependency,1.6-5; 1.7-1; 1.7-5,GPL (>= 2) | file LICENCE,Release-preparation installed metadata; historical records separate,External installation; not included
+C156,scTenifoldKnk,External software dependency,1.1,GPL (>= 2),Release-preparation installed metadata; historical records separate,External installation; not included
+C156,scTenifoldNet,External software dependency,1.4,GPL (>= 2),Release-preparation installed metadata; historical records separate,External installation; not included

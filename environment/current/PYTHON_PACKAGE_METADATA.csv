@@ -1,0 +1,9 @@
+package,observed_version,license_metadata,observed_on,scope
+numpy,1.26.4,BSD-style metadata; see installed distribution for complete component terms,2026-11-29,Observed preparation environment; not a historical runtime pin
+pandas,2.1.4,BSD-style metadata; see installed distribution for complete component terms,2026-11-29,Observed preparation environment; not a historical runtime pin
+scipy,1.11.4,BSD-style metadata; see installed distribution for complete component terms,2026-11-29,Observed preparation environment; not a historical runtime pin
+matplotlib,3.8.0,PSF,2026-11-29,Observed preparation environment; not a historical runtime pin
+networkx,3.1,BSD-3-Clause (installed LICENSE.txt),2026-11-29,Observed preparation environment; not a historical runtime pin
+requests,2.31.0,Apache-2.0 (installed package metadata),2026-11-29,Observed preparation environment; not a historical runtime pin
+scikit-learn,1.2.2,BSD-style metadata; see installed distribution for complete component terms,2026-11-29,Observed preparation environment; not a historical runtime pin
+PyMuPDF,1.27.2.3,AGPL-3.0 or Artifex commercial license,2026-11-29,Observed preparation environment; not a historical runtime pin
