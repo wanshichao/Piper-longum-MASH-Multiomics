@@ -2,7 +2,7 @@
 
 **Code release v1.1.0** · Code author: **Shichao Wan**
 
-This repository accompanies *Integrating Serum Pharmacochemistry and Human Liver Multi-Omics to Investigate the Potential Hepatoprotective Activity of Piper longum, a Food–Medicine Dual-Use Plant, in Metabolic Dysfunction-Associated Steatohepatitis*.
+This repository accompanies the manuscript entitled "Integrating Serum Pharmacochemistry and Multi-Omics to Prioritize Piper longum Constituents for MASH Protection: A Food–Medicine Homology Perspective".
 
 The code explores human liver cell states, spatial context and candidate mechanisms relevant to *Piper longum* (long pepper) and metabolic dysfunction-associated steatohepatitis (MASH). It brings together single-nucleus, CosMx spatial and bulk transcriptomic evidence for computational candidate prioritization.
 
