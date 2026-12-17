@@ -3,9 +3,7 @@ message: 'Please cite this code release and the associated manuscript. Code auth
   Shichao Wan. MIT applies only to the 24 files listed in docs/MIT_LICENSED_FILES.csv. P02 is excluded;
   see P02_LICENSE_NOTICE.md. Third-party software and data retain their own terms.'
 type: software
-title: 'Analysis code for: Integrating Serum Pharmacochemistry and Human Liver Multi-Omics to Investigate
-  the Potential Hepatoprotective Activity of Piper longum, a Food–Medicine Dual-Use Plant, in Metabolic
-  Dysfunction-Associated Steatohepatitis'
+title: 'Analysis code for: Integrating Serum Pharmacochemistry and Multi-Omics to Prioritize Piper longum Constituents for MASH Protection: A Food–Medicine Homology Perspective'
 version: 1.1.0
 date-released: '2026-11-29'
 authors:
@@ -26,9 +24,7 @@ keywords:
 - steatohepatitis
 preferred-citation:
   type: unpublished
-  title: Integrating Serum Pharmacochemistry and Human Liver Multi-Omics to Investigate the Potential
-    Hepatoprotective Activity of Piper longum, a Food–Medicine Dual-Use Plant, in Metabolic Dysfunction-Associated
-    Steatohepatitis
+  title: 'Integrating Serum Pharmacochemistry and Multi-Omics to Prioritize Piper longum Constituents for MASH Protection: A Food–Medicine Homology Perspective'
   authors:
   - family-names: Huang
     given-names: Wei
